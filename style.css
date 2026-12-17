@@ -85,3 +85,4 @@ details p { color: var(--muted); margin: 10px 0 2px; }
 .legal .updated { color: var(--muted); margin-top: 0; }
 footer { text-align: center; color: var(--muted); padding: 26px 20px 40px; border-top: 1px solid var(--line); font-size: 14px; }
 footer a { color: var(--muted); }
+.formlink { text-align: center; color: var(--muted); font-size: 14px; margin-top: 12px; }
