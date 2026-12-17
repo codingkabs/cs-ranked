@@ -76,3 +76,4 @@ footer a { color: var(--muted); }
 .soon { text-align: center; background: var(--card); border: 2px dashed var(--gold); border-radius: 18px; padding: 26px 20px; }
 .need { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; margin: 0 0 18px; }
 .need li { margin: 6px 0; }
+.faqgroup { font-family: Mont, system-ui, sans-serif; font-weight: 800; color: var(--gold); font-size: 17px; text-transform: uppercase; letter-spacing: 1px; margin: 26px 0 10px; }
